@@ -1,0 +1,18 @@
+Enter username: admin
+Enter password: 111
+Incorrect username or password
+Attempts remaining: 2
+
+Enter username: admin
+Enter password: abc
+Incorrect username or password
+Attempts remaining: 1
+
+Enter username: admin
+Enter password: xyz
+Incorrect username or password
+
+Too many failed attempts
+Access restricted for 10 seconds
+
+System unlocked. Try again.
